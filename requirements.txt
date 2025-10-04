@@ -1,0 +1,9 @@
+networkx>=3.2
+pandas>=2.2
+numpy>=2.0
+matplotlib>=3.8
+seaborn>=0.13
+python-louvain>=0.16
+scikit-learn>=1.5
+streamlit>=1.37
+pyvis>=0.3.2
